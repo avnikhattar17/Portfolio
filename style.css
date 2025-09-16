@@ -1,0 +1,106 @@
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0a1a3f; /* Navy blue background */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* Main container */
+.portfolio-container {
+    display: flex;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    overflow: hidden;
+    max-width: 700px;
+    width: 90%;
+}
+
+/* Photo box */
+.photo-box {
+    flex: 1;
+    background-color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.profile-photo {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 4px solid gold; /* Golden border */
+}
+
+/* Text box */
+.text-box {
+    flex: 1;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.text-box h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.text-box p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Coding animation area */
+.coding-animation {
+    position: absolute;
+    bottom: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    color: #fff; /* Vibrant white */
+    font-size: 1.1rem;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 24ch;
+    animation: typing 4s steps(24) infinite, blink 0.75s step-end infinite;
+}
+
+/* Typing animation */
+@keyframes typing {
+    0% {
+        width: 0;
+    }
+    50% {
+        width: 24ch;
+    }
+    100% {
+        width: 0;
+    }
+}
+
+/* Blinking caret */
+@keyframes blink {
+    from, to {
+        border-right: 2px solid transparent;
+    }
+    50% {
+        border-right: 2px solid #fff;
+    }
+}
